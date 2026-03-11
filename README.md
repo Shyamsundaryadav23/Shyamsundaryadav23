@@ -1,8 +1,3 @@
-## Hi there 👋
-
-<!--
-**Shyamsundaryadav23/Shyamsundaryadav23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 # Hi 👋, I'm Shyam
 
 🎓 B.Tech Computer Engineering student at Pimpri Chinchwad College of Engineering, Pune, India.  
@@ -36,5 +31,4 @@
 
 ## 📫 Connect With Me
 - GitHub: https://github.com/Shyamsundaryadav23
-- LinkedIn: 
--->
+- LinkedIn:
